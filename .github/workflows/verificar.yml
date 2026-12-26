@@ -21,22 +21,7 @@ jobs:
       - name: Estructura, enlaces, SVG e idioma
         run: docker compose run --rm -T lab ./scripts/verificar-enlaces.sh
 
-      - name: shellcheck de scripts/ y de las soluciones
-        run: |
-          docker compose run --rm -T lab bash -c '
-            shopt -s globstar nullglob
-            files=(scripts/*.sh)
-            for f in bootcamp/week-*/**/solucion/**/*; do
-              [[ -f $f ]] && head -1 "$f" | grep -q bash && files+=("$f")
-            done
-            shellcheck -S warning "${files[@]}"'
+      - name: shellcheck de scripts/
+        run: docker compose run --rm -T lab bash -c 'shellcheck -S warning scripts/*.sh'
 
-      # Cada solución de referencia tiene que pasar el autograding de su semana.
-      # Cuando las soluciones se muden al repo del instructor, este paso va con ellas.
-      - name: Las soluciones pasan su checks.json
-        run: |
-          shopt -s nullglob
-          for f in bootcamp/week-*/checks.json; do
-            semana=$(basename "$(dirname "$f")" | cut -d- -f2)
-            ENTREGA=solucion ./scripts/verificar-semana.sh "$semana"
-          done
+      # Las soluciones viven en el repo privado del instructor: se validan allí, no en este CI.
