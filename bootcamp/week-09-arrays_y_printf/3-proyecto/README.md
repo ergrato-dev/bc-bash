@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Desde la semana 03, `bk-run` guarda en `bk-run.log` cada comando que ejecutas, su salida y su código de salida. Después de unas semanas, ese log tiene cientos de bloques y nadie lo lee. Esta semana escribes **`bin/bk-report`**: lee el log, cuenta con **arrays asociativos** cuántas veces se ejecutó cada comando y cuántas falló, y lo enseña en una **tabla alineada con `printf`**. Como `bashkit` saca sus subcomandos de `bin/`, `bashkit report` funciona sin tocar el dispatcher ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)).

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 En un servidor no basta con ejecutar un comando: hay que saber después qué se ejecutó, cuándo, qué dijo y si salió bien. Esta semana escribes **`bk-run`**, el segundo comando de `bashkit` ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)). Recibe cualquier comando, lo ejecuta, te enseña su salida y la guarda en un log junto con la fecha y el código de salida:

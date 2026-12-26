@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Cuando entras en una máquina que no conoces (un servidor, un contenedor, el equipo de otra persona), lo primero es saber dónde estás: con qué usuario, en qué equipo, qué bash hay y dónde va a buscar los comandos. Esta semana escribes el primer comando de verdad de `bashkit`, **`bk-info`**, que lo imprime todo de un vistazo ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)).

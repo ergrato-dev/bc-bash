@@ -256,3 +256,11 @@ Solo enlaces comprobados al escribir la semana; nada inventado.
 - No generar contenido de semanas futuras si no se pidió explícitamente.
 - Al cerrar una semana, `./scripts/verificar-enlaces.sh` comprueba voseo, herramientas prohibidas y estilo de SVG; debe salir limpio.
 - Tono: directo, sin relleno, orientado al profesional.
+
+<!-- uso-ia:inicio -->
+## Uso de IA e integridad académica
+
+- Toda semana nueva lleva el aviso de uso de IA en el proyecto y en la rúbrica, antes del primer `##`.
+  Copia el bloque `uso-ia` de una semana existente y ajusta los enlaces.
+- La norma está en `docs/uso-de-ia.md`. No la contradigas en enunciados ni rúbricas.
+<!-- uso-ia:fin -->

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Los logs, los volcados de base de datos y los temporales se acumulan hasta que un día el disco se llena y el servicio se cae. La solución de siempre es un `find ... -delete` en un cron, y el error de siempre es que borre lo que no debía: una carpeta mal escrita, un enlace que apuntaba fuera, un nombre con espacios que se partió en dos. Escribes **`bk-clean`**, el sexto comando de `bashkit` ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)): borra los archivos de una o varias carpetas que llevan más de N días sin cambiar, y con `--dry-run` enseña antes la lista.

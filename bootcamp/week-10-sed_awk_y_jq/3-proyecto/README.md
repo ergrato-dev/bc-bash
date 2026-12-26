@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 `bk-top-ips` (semana 04) cuenta IP, pero un access log tiene mucho más: la fecha, la ruta, el código de respuesta, los bytes. Para llevarlo a una hoja de cálculo o a otro programa hace falta un formato que entiendan: **CSV** (una fila por línea, columnas separadas por comas) o **JSON**. Esta semana escribes **`bin/bk-logs`**, una cadena de tres herramientas: **`sed`** saca los campos de cada línea, **`awk`** los arregla y escribe el CSV, y **`jq`** construye el JSON. Como `bashkit` saca sus subcomandos de `bin/`, `bashkit logs` funciona sin tocar el dispatcher ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)).

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Cuando un servidor web va lento, la primera pregunta es quién le está pidiendo tanto: un cliente legítimo, un robot o un ataque. La respuesta está en el access log, y se saca con la receta de esta semana. Escribes **`bk-top-ips`**, el tercer comando de `bashkit` ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)): recibe un access log y enseña las IP que más peticiones hacen, de más a menos.

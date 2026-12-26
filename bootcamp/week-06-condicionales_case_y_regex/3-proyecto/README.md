@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Un script que recibe una IP, un email o un número de versión desde fuera (un argumento, un archivo de configuración, una variable de entorno) no puede fiarse de él. Si `10.0.0.300` llega hasta un `ssh` o `1.2` hasta una etiqueta de git, el error aparece mucho después y lejos de su causa. Escribes **`bk-check`**, el quinto comando de `bashkit` ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)): recibe un tipo y un valor, y dice si el valor tiene el formato correcto.

@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 `bashkit` ya tiene seis comandos, y cada uno avisa de los errores a su manera: un `echo ... >&2` y un `exit` copiados una y otra vez. Esta semana sacas lo repetido a una **librería**, `lib/core.sh`, con tres funciones que cualquier comando carga con `source`: `log` (avisar), `die` (avisar y parar) y `require` (comprobar que existe un comando). Y escribes **`bin/bashkit`**, un **dispatcher**: un solo comando que recibe el nombre de un subcomando y ejecuta el `bk-*` que le toca ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)).

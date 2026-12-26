@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Las cámaras, los móviles y la gente ponen nombres como `Mi Foto (1).JPG` o `Canción del Verano.MP3`. Funcionan, pero obligan a citar en cada comando, se rompen en un script sin comillas y dan problemas en URLs y en servidores que distinguen mayúsculas. Escribes **`bk-rename`**, el cuarto comando de `bashkit` ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)): recibe un archivo y le pone un nombre limpio, solo con expansiones de parámetros de bash.

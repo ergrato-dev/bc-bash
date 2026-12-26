@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Entras en una máquina y quieres saber si está sana: si queda disco, si `/tmp` se puede escribir, si responde una URL. Son comprobaciones cortas, pero una sola colgada (una URL que no contesta) puede dejarte esperando un minuto. Esta semana `bashkit` aprende a lanzarlas todas a la vez, con lo que viste en los labs:

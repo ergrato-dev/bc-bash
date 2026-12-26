@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 `bk-run` (semana 03) es el comando del kit que más se usa: ejecuta otro comando y apunta en un log su salida y su código. Funciona bien mientras lo lanzas tú, uno cada vez. Pero un cron, dos terminales o un CI pueden lanzar dos `bk-run` a la vez sobre el mismo log, y entonces pasa esto (con el `bk-run` de la semana pasada):

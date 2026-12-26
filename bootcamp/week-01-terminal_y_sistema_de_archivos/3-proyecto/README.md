@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Entras en un equipo de operaciones. Cada persona tiene sus propios scripts sueltos en carpetas distintas y nadie sabe dónde está cada cosa. Tu primera tarea es poner orden: una carpeta con una estructura clara que irá creciendo durante todo el bootcamp hasta ser **`bashkit`**, una herramienta de línea de comandos completa ([docs/proyecto-hilo-conductor.md](../../../docs/proyecto-hilo-conductor.md)).

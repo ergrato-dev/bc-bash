@@ -2,6 +2,12 @@
 
 ⏱ Duración estimada: ~3 h 30 min
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 `bashkit` ya tiene diez comandos. Cada vez que cambias uno, ¿cómo sabes que los otros nueve siguen funcionando? Hasta ahora, probándolos a mano. Esta semana el kit aprende a comprobarse solo, con lo que viste en los labs:
