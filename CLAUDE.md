@@ -62,12 +62,10 @@ week-NN-nombre_del_tema/
 │   ├── README.md              # Índice de labs con duración estimada
 │   └── lab-NN-nombre/
 │       ├── README.md          # Enunciado, instrucciones, criterios de éxito
-│       ├── starter/           # scripts y datos con TODOs
-│       └── solucion/          # solución de referencia (pasa a repo privado)
+│       └── starter/           # scripts y datos con TODOs
 ├── 3-proyecto/
 │   ├── README.md
 │   ├── starter/               # bashkit de la semana anterior + TODOs
-│   ├── solucion/              # bashkit al terminar esta semana
 │   └── tests/                 # datos y dobles que usa checks.json
 ├── 4-recursos/
 │   ├── ebooks-free/README.md
@@ -109,7 +107,7 @@ main "$@"
 - Citar siempre `"$var"` y `"$@"`. `[[ ]]` en lugar de `[ ]`. `$(...)` en lugar de backticks.
 - Nunca `for f in $(ls)` ni `cat archivo | while`: `find -print0` + `while IFS= read -r -d ''`, o un glob.
 - Mensajes de error a `stderr` (`>&2`) y código de salida distinto de 0.
-- `shellcheck` limpio en todo script de `solucion/` (los labs rotos a propósito, no).
+- `shellcheck` limpio en todo script de la solución del proyecto (los labs rotos a propósito, no).
 - Nada borra fuera de un directorio temporal (`mktemp -d`) o de la carpeta del lab.
 
 ## Estándares de idioma
@@ -192,7 +190,7 @@ Versiones del stack: `docs/stack-versions.md`. No usar otras.
 
 ## Autograding
 
-Cada check corre dentro del laboratorio Docker, en un directorio temporal propio, contra `3-proyecto/starter/` (o `solucion/` con `ENTREGA=solucion`). Contrato completo en `docs/autograding.md`.
+Cada check corre dentro del laboratorio Docker, en un directorio temporal propio, contra `3-proyecto/starter/` (o `solucion/`, copiada temporalmente, con `ENTREGA=solucion`). Contrato completo en `docs/autograding.md`.
 
 ```json
 { "id": "info-user", "descripcion": "...", "cmd": "{proyecto}/bin/bk-info", "assert": "stdout~usuario: ", "pista": "3-proyecto/README.md, paso 2" }
@@ -205,8 +203,8 @@ docker compose run --rm lab                        # shell dentro del laboratori
 ./scripts/verificar-enlaces.sh                     # estructura, enlaces, SVG, idioma
 ./scripts/generar-navegacion.sh NN                 # tabla anterior/siguiente al pie de cada documento
 ./scripts/verificar-semana.sh NN                   # autograding de una semana
-ENTREGA=solucion ./scripts/verificar-semana.sh NN  # valida la solución de referencia
-shellcheck bootcamp/week-NN-*/**/solucion/**/*     # dentro del laboratorio
+ENTREGA=solucion ./scripts/verificar-semana.sh NN  # valida la solución, copiada temporalmente desde bc-instructor
+shellcheck bootcamp/week-NN-*/3-proyecto/solucion/**/*  # dentro del laboratorio, con la copia temporal
 ```
 
 ## Contenido esperado por sección
@@ -249,7 +247,7 @@ Solo enlaces comprobados al escribir la semana; nada inventado.
 
 ## Notas para Claude al generar contenido
 
-- Las soluciones se moverán al repo privado `ergrato-dev/bc-bash-instructor` (misma ruta relativa); hasta entonces viven aquí.
+- Las soluciones no viven aquí, ni publicadas ni en `.gitignore`. Los labs son guiados y no llevan `solucion/`. La del proyecto va en el repo privado `ergrato-dev/bc-instructor`, en `bc-bash/week-NN-slug/3-proyecto/solucion/`. Para validarla, cópiala temporalmente a `3-proyecto/solucion/`, corre `ENTREGA=solucion ./scripts/verificar-semana.sh NN` y bórrala antes del commit. El CI no la comprueba.
 - Cada semana nueva lleva `checks.json` escrito antes que el contenido y pasa `./scripts/verificar-enlaces.sh`.
 - Probar toda solución dentro del laboratorio (`docker compose run --rm lab`) y pegar los outputs reales.
 - Al generar teoría, máximo 600 palabras de prosa por archivo. Preferir ejemplos concretos sobre explicaciones abstractas.
